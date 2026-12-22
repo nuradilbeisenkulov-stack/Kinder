@@ -1,0 +1,224 @@
+@font-face{
+    font-family: Nunito;
+    src: url(assets/Nunito.ttf);
+    font-weight: 200 1000;
+}
+@font-face{
+    font-family: Caveat;
+    src: url(assets/Caveat.ttf);
+    font-weight: 400 700;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    min-width: 1200px;
+    margin: 0;
+    color: rgb(7, 59, 130);
+    font-size: 17px;
+    font-family: Nunito, Arial, sans-serif;
+    font-weight: 600;
+    line-height: 1.5;
+}
+.qy{
+    width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+}
+img{
+    display: block;
+    width: 100%;
+}
+a{
+    color: inherit;
+    font-weight: 850;
+    text-decoration: none;
+}
+a:hover, em{
+    color: rgb(233, 56, 19);
+    font-style: normal;
+}
+h1, h2{
+    margin: 0;
+    font-weight: 950;
+    letter-spacing: -.04em;
+    line-height: 1.05;
+}
+h1{
+    font-size: 66px;
+    paint-order: stroke fill;
+    -webkit-text-stroke: .1em white;
+}
+h2{
+    font-size: 42px;
+}
+p{
+    margin-top: 18px;
+    margin-bottom: 24px;
+}
+.qg{
+    display: inline-block;
+    font-size: 34px;
+    font-family: Caveat;
+    font-weight: 700;
+    line-height: normal;
+    transform: rotate(-4deg);
+    border-bottom: 4px solid #ffba00;
+    margin-bottom: 16px;
+}
+button, .qv, .qq, .rr a{
+    display: inline-block;
+    background-color: white;
+    color: rgb(7, 59, 130);
+    border: none;
+    padding: 12px 21px;
+    border-radius: 40px;
+    font-size: 17px;
+    font-family: Nunito;
+    font-weight: 850;
+    line-height: normal;
+    cursor: pointer;
+    box-shadow: 0 4px #073b821c;
+    transition: background-color .25s, color .25s;
+}
+.qv, button[aria-pressed=true]{
+    background-color: rgb(233, 56, 19);
+    color: white;
+}
+.qv:hover, button:hover{
+    background-color: rgb(7, 59, 130);
+    color: white;
+}
+.rr{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+.qw{
+    height: 74px;
+    background-color: rgb(244, 67, 11);
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+.qw .qy{
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.qw .qy > a:first-child{
+    align-self: flex-start;
+}
+.qe{
+    width: 132px;
+    margin-top: 5px;
+}
+.qr{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.qr [aria-current], .qw .qr a:hover{
+    color: inherit;
+    text-decoration: underline 3px;
+    text-underline-offset: 6px;
+}
+.qq{
+    color: rgb(233, 56, 19);
+    padding: 9px 18px;
+}
+.qt{
+    padding: 36px 0;
+    text-align: center;
+    background-color: #e4f7ff;
+    border-bottom: 9px solid rgb(244, 67, 11);
+}
+.qt .qr{
+    margin-bottom: 18px;
+}
+.qu{
+    display: grid;
+    grid-template-columns: 542px 542px;
+    gap: 56px;
+    align-items: center;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.rw{
+    position: relative;
+    overflow: hidden;
+    background-color: #a7e8ff;
+    background-image: url(assets/sky.svg);
+    background-position: center;
+    background-size: cover;
+}
+.rw:after{
+    content: "";
+    display: block;
+    height: 58px;
+    background: url(assets/wave.svg) repeat-x center/220px 58px;
+    transform: rotate(180deg);
+}
+.rt h2{
+    font-size: 32px;
+}
+body:has(.rw){
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+main:has(.rw){
+    display: grid;
+}
+.rw{
+    display: grid;
+    grid-template-rows: 1fr auto;
+}
+.re{
+    width: 70%;
+    position: relative;
+    margin: auto;
+    margin-top: 65px;
+    margin-bottom: 24px;
+    transform: rotate(-6deg);
+}
+.re img:first-child{
+    position: absolute;
+    width: 50%;
+    right: 1%;
+    top: -21%;
+    transform: rotate(20deg);
+}
+.re img:last-child{
+    position: relative;
+}
+.rr a{
+    padding: 9px 14px;
+    font-size: 16px;
+}
+.rt{
+    background-color: white;
+    border-radius: 32px;
+    box-shadow: 0 10px #077cbd30;
+    padding: 34px;
+}
+.rt label{
+    font-weight: 800;
+}
+.rt input{
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+    margin-bottom: 17px;
+    padding: 12px;
+    font-family: Nunito, sans-serif;
+    font-size: 16px;
+    border: 1px solid #bad9f3;
+    border-radius: 12px;
+    background-color: #f3f9ff;
+}
+[hidden]{
+    display: none;
+}

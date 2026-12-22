@@ -1,0 +1,293 @@
+@font-face{
+    font-family: Nunito;
+    src: url(assets/Nunito.ttf);
+    font-weight: 200 1000;
+}
+@font-face{
+    font-family: Caveat;
+    src: url(assets/Caveat.ttf);
+    font-weight: 400 700;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    min-width: 1200px;
+    margin: 0;
+    color: rgb(7, 59, 130);
+    font-size: 17px;
+    font-family: Nunito, Arial, sans-serif;
+    font-weight: 600;
+    line-height: 1.5;
+}
+.qy{
+    width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+}
+img{
+    display: block;
+    width: 100%;
+}
+a{
+    color: inherit;
+    font-weight: 850;
+    text-decoration: none;
+}
+a:hover, em{
+    color: rgb(233, 56, 19);
+    font-style: normal;
+}
+h1, h2, h3{
+    margin: 0;
+    font-weight: 950;
+    letter-spacing: -.04em;
+    line-height: 1.05;
+}
+h1{
+    font-size: 66px;
+    paint-order: stroke fill;
+    -webkit-text-stroke: .1em white;
+}
+h2{
+    font-size: 42px;
+}
+h3{
+    font-size: 25px;
+}
+p{
+    margin-top: 18px;
+    margin-bottom: 24px;
+}
+.qg{
+    display: inline-block;
+    font-size: 34px;
+    font-family: Caveat;
+    font-weight: 700;
+    line-height: normal;
+    transform: rotate(-4deg);
+    border-bottom: 4px solid #ffba00;
+    margin-bottom: 16px;
+}
+button, .qv, .ql, .qq, .wo span{
+    display: inline-block;
+    background-color: white;
+    color: rgb(7, 59, 130);
+    border: none;
+    padding: 12px 21px;
+    border-radius: 40px;
+    font-size: 17px;
+    font-family: Nunito;
+    font-weight: 850;
+    line-height: normal;
+    cursor: pointer;
+    box-shadow: 0 4px #073b821c;
+    transition: background-color .25s, color .25s;
+}
+.qv, button[aria-pressed=true]{
+    background-color: rgb(233, 56, 19);
+    color: white;
+}
+.qv:hover, button:hover, .ql:hover{
+    background-color: rgb(7, 59, 130);
+    color: white;
+}
+.wy, .wo{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+.qw{
+    height: 74px;
+    background-color: rgb(244, 67, 11);
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+.qw .qy{
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.qw .qy > a:first-child{
+    align-self: flex-start;
+}
+.qe{
+    width: 132px;
+    margin-top: 5px;
+}
+.qr{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.qr [aria-current], .qw .qr a:hover{
+    color: inherit;
+    text-decoration: underline 3px;
+    text-underline-offset: 6px;
+}
+.qq{
+    color: rgb(233, 56, 19);
+    padding: 9px 18px;
+}
+.qt{
+    padding: 36px 0;
+    text-align: center;
+    background-color: #e4f7ff;
+    border-bottom: 9px solid rgb(244, 67, 11);
+}
+.qt .qr{
+    margin-bottom: 18px;
+}
+.ww{
+    position: relative;
+    overflow: hidden;
+    background-color: #a7e8ff;
+    background-image: url(assets/sky.svg);
+    background-position: center;
+    background-size: cover;
+}
+.ww:after{
+    content: "";
+    display: block;
+    height: 58px;
+    background: url(assets/wave.svg) repeat-x center/220px 58px;
+    transform: rotate(180deg);
+}
+.qj{
+    display: grid;
+    grid-template-columns: 364px 364px 364px;
+    gap: 24px;
+    margin-top: 36px;
+    margin-bottom: 70px;
+}
+.qk{
+    position: relative;
+    text-align: center;
+    padding: 26px;
+    border-radius: 32px;
+    background: linear-gradient(#9de4ff, #effbff);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.qk:nth-child(3n+2), .wo{
+    background: linear-gradient(130deg, #fff0ad, #ffca35);
+}
+.qk:nth-child(3n){
+    background: linear-gradient(#ffad93, #fff1eb);
+}
+.qk:target{
+    outline: 3px solid rgb(233, 56, 19);
+}
+.qk img{
+    margin-top: -15px;
+    margin-bottom: 5px;
+    filter: drop-shadow(0 9px 6px #82390024);
+}
+.ql{
+    margin-top: auto;
+}
+.ql:after{
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+dialog{
+    width: 440px;
+    border: none;
+    border-radius: 30px;
+    color: inherit;
+    text-align: center;
+    padding: 24px;
+}
+dialog::backdrop{
+    background-color: #06214999;
+}
+.qx, .wi{
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 1;
+    padding: 0;
+    width: 42px;
+    height: 42px;
+    font-size: 23px;
+}
+.qx{
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    line-height: 42px;
+}
+.qc{
+    border-radius: 20px;
+    margin-bottom: 18px;
+}
+.qc img{
+    max-height: 32vh;
+    object-fit: contain;
+}
+.wo{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 40px;
+    padding: 32px 5%;
+    margin-bottom: 70px;
+}
+.ww{
+    text-align: center;
+    padding-top: 68px;
+}
+.ww img{
+    position: absolute;
+    width: 37%;
+    max-width: 510px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.we{
+    left: -3%;
+}
+.wr{
+    right: -4%;
+    clip-path: inset(0 0 16%);
+}
+.wp{
+    position: relative;
+    width: 54%;
+    margin: auto;
+}
+.wy{
+    justify-content: center;
+    margin-top: 25px;
+}
+.wy button{
+    background-color: #edf8ff;
+}
+.wy button:hover, .wy button[aria-pressed=true]{
+    background-color: rgb(7, 59, 130);
+}
+.wu{
+    text-align: center;
+}
+.wu img{
+    width: 160px;
+    margin: auto;
+}
+.wo img{
+    width: 190px;
+    margin: -56px 0;
+    transform: rotate(-15deg);
+}
+.wo strong{
+    font-size: 42px;
+    font-family: Caveat;
+    font-weight: 700;
+    line-height: normal;
+}
+[hidden]{
+    display: none;
+}

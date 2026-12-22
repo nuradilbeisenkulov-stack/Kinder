@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200">
+    <title>page 1 — Главная | Kinder</title>
+    <link rel="stylesheet" href="page 1.css">
+    <script defer src="page 1.js"></script>
+</head>
+<body>
+    <div class="qw" role="banner">
+        <div class="qy">
+            <a href="page 1.html">
+                <img class="qe" src="assets/logo.svg" alt="Kinder">
+            </a>
+            <div class="qr" role="navigation">
+                <a href="page 1.html" aria-current="page">Главная</a>
+                <a href="page 2.html">Продукты</a>
+                <a href="page 3.html">О компании</a>
+                <a href="page 4.html">Контакты</a>
+            </div>
+            <a class="qq" href="#quiz">✦ Подобрать вкус</a>
+        </div>
+    </div>
+
+    <main>
+        <div class="qs" role="region" aria-label="Витрина Kinder" aria-live="polite">
+            <div class="slide">
+                <div class="qy qu">
+                    <div>
+                        <div class="qg">Мир Kinder</div>
+                        <h1>Маленькие<br><em>радости</em></h1>
+                        <p>А ты сначала съедаешь шоколад или сразу открываешь жёлтую капсулу?</p>
+                        <div class="qd">
+                            <a class="qv" href="page 2.html">Все продукты →</a>
+                            <a class="qf" href="#video">▶ Смотреть видео</a>
+                        </div>
+                    </div>
+                    <div class="qh">
+                        <img class="qz" src="assets/hero.png" alt="Kinder Bueno с ореховым кремом">
+                        <img class="qb" src="assets/surprise.png" alt="Kinder Сюрприз">
+                        <img class="qn" src="assets/chocolate.png" alt="Kinder Chocolate">
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" hidden>
+                <div class="qy qu">
+                    <div>
+                        <div class="qg">Мир Kinder</div>
+                        <h1>Хрустящий<br><em>Bueno</em></h1>
+                        <p>Под тонким слоем шоколада прячется вафля с нежным кремом из лесных орехов.</p>
+                        <div class="qd">
+                            <a class="qv" href="page 2.html#bueno">О продукте →</a>
+                            <a class="qf" href="#video">▶ Смотреть видео</a>
+                        </div>
+                    </div>
+                    <div class="qh">
+                        <img class="qm" src="assets/bueno.png" alt="Bueno">
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" hidden>
+                <div class="qy qu">
+                    <div>
+                        <div class="qg">Мир Kinder</div>
+                        <h1>Внутри<br><em>сюрприз!</em></h1>
+                        <p>Сначала раскрой шоколадное яйцо, а потом открой капсулу. Какая игрушка попадётся сегодня?</p>
+                        <div class="qd">
+                            <a class="qv" href="page 2.html#surprise">О продукте →</a>
+                            <a class="qf" href="#video">▶ Смотреть видео</a>
+                        </div>
+                    </div>
+                    <div class="qh">
+                        <img class="qm" src="assets/surprise.png" alt="сюрприз!">
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" hidden>
+                <div class="qy qu">
+                    <div>
+                        <div class="qg">Мир Kinder</div>
+                        <h1>Молочный<br><em>Ломтик</em></h1>
+                        <p>Два мягких бисквита с какао и воздушная молочная начинка. Прямо из холодильника!</p>
+                        <div class="qd">
+                            <a class="qv" href="page 2.html#slice">О продукте →</a>
+                            <a class="qf" href="#video">▶ Смотреть видео</a>
+                        </div>
+                    </div>
+                    <div class="qh">
+                        <img class="qm" src="assets/slice.png" alt="Ломтик">
+                    </div>
+                </div>
+            </div>
+            <div class="qp">
+                <button id="prev" aria-label="Предыдущий слайд">←</button>
+                <button aria-label="Мир Kinder" aria-pressed="true"></button>
+                <button aria-label="Kinder Bueno"></button>
+                <button aria-label="Kinder Сюрприз"></button>
+                <button aria-label="Kinder Молочный Ломтик"></button>
+                <button id="next" aria-label="Следующий слайд">→</button>
+            </div>
+        </div>
+
+        <div class="qy">
+            <div class="qa">
+                <h2>Любимые <em>вкусы</em></h2>
+                <a href="page 2.html">Все продукты →</a>
+            </div>
+            <div class="qj">
+                <div class="qk" role="article" id="chocolate">
+                    <p hidden>Каждый маленький батончик завёрнут отдельно. Разломи его пополам, и увидишь белую молочную начинку.</p>
+                    <img src="assets/chocolate.png" alt="Kinder Chocolate">
+                    <h3>Kinder Chocolate</h3>
+                    <p>Молочный шоколад с нежной молочной начинкой.</p>
+                    <a class="ql" href="page 2.html#chocolate" data-link="https://www.kinder.com/kz/ru/kinder-chocolate" aria-label="Подробнее о Kinder Chocolate">Подробнее →</a>
+                </div>
+                <div class="qk" role="article" id="surprise">
+                    <p hidden>Под слоем молочного шоколада — белый внутренний слой. А в самой середине спрятана капсула с игрушкой.</p>
+                    <img src="assets/surprise.png" alt="Kinder Сюрприз">
+                    <h3>Kinder Сюрприз</h3>
+                    <p>Шоколадное яйцо с игрушкой внутри.</p>
+                    <a class="ql" href="page 2.html#surprise" data-link="https://www.kinder.com/kz/ru/kinder-surprise" aria-label="Подробнее о Kinder Сюрприз">Подробнее →</a>
+                </div>
+                <div class="qk" role="article" id="bueno">
+                    <p hidden>У каждой подушечки тонкие вафельные стенки. Внутри — крем с фундуком, сверху — полоски тёмного шоколада.</p>
+                    <img src="assets/bueno.png" alt="Kinder Bueno">
+                    <h3>Kinder Bueno</h3>
+                    <p>Тонкая вафля с кремом из лесных орехов под слоем шоколада.</p>
+                    <a class="ql" href="page 2.html#bueno" data-link="https://www.kinder.com/kz/ru/kinder-bueno" aria-label="Подробнее о Kinder Bueno">Подробнее →</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="quiz" class="qy">
+            <div aria-live="polite">
+                <div class="qi">
+                    <div class="qg">Два коротких вопроса</div>
+                    <h2>Какой Kinder <em>твой?</em></h2>
+                    <button class="qv" data-step="first">Подобрать вкус →</button>
+                </div>
+
+                <div class="qi" id="first" hidden>
+                    <div class="qg">Вопрос 1 из 2</div>
+                    <h2>Чего хочется сегодня?</h2>
+                    <button data-step="crunch">Что-то хрустящее</button>
+                    <button data-step="soft">Нежный десерт</button>
+                    <button data-step="toy">Сюрприз</button>
+                </div>
+
+                <div class="qi" id="crunch" hidden>
+                    <div class="qg">Вопрос 2 из 2</div>
+                    <h2>С чем вкуснее?</h2>
+                    <button data-product="bueno" data-name="Bueno">С орехами</button>
+                    <button data-product="cereals" data-name="Злаки">Со злаками</button>
+                </div>
+
+                <div class="qi" id="soft" hidden>
+                    <div class="qg">Вопрос 2 из 2</div>
+                    <h2>Что любишь больше?</h2>
+                    <button data-product="slice" data-name="Молочный Ломтик">С бисквитом</button>
+                    <button data-product="chocolate" data-name="Chocolate">С шоколадом</button>
+                </div>
+
+                <div class="qi" id="toy" hidden>
+                    <div class="qg">Вопрос 2 из 2</div>
+                    <h2>Какой сюрприз выберешь?</h2>
+                    <button data-product="joy" data-name="Joy">С ложечкой</button>
+                    <button data-product="surprise" data-name="Сюрприз">В шоколадном яйце</button>
+                </div>
+
+                <div class="qi" id="answer" hidden>
+                    <div class="qg">Твой выбор</div>
+                    <h2>Kinder</h2>
+                    <a class="qv">О продукте →</a>
+                    <button data-step="first">Ещё раз</button>
+                </div>
+            </div>
+            <img src="assets/joy.png" alt="Kinder Joy">
+        </div>
+
+        <div id="video">
+            <div class="qy qu">
+                <div>
+                    <h2>Дарим радость<br>с 1968 года</h2>
+                    <p>Всё началось в итальянском городе Альба с маленькой шоколадки с молочной начинкой. Загляни в наш семейный альбом и посмотри, какой была первая упаковка Kinder.</p>
+                    <a class="qv" href="page 3.html">История Kinder →</a>
+                </div>
+                <div class="qo">
+                    <video aria-label="Видео о Kinder без звука" controls muted autoplay loop playsinline src="assets/kinder.mp4#t=0.1"></video>
+                </div>
+            </div>
+        </div>
+
+        <dialog aria-labelledby="name">
+            <button class="qx" aria-label="Закрыть">x</button>
+            <div class="qc"></div>
+            <h2 id="name"></h2>
+            <p></p>
+            <a class="qv">Состав на сайте Kinder ↗</a>
+        </dialog>
+    </main>
+
+    <div class="qt" role="contentinfo">
+        <div class="qr" role="navigation">
+            <a href="page 1.html" aria-current="page">Главная</a>
+            <a href="page 2.html">Продукты</a>
+            <a href="page 3.html">О компании</a>
+            <a href="page 4.html">Контакты</a>
+        </div>
+        <a href="https://www.ferrero.com/kz/ru/contact-us">Поддержка Ferrero ↗</a>
+    </div>
+</body>
+</html>

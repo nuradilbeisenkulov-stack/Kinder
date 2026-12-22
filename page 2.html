@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200">
+    <title>page 2 — Продукты | Kinder</title>
+    <link rel="stylesheet" href="page 2.css">
+    <script defer src="page 2.js"></script>
+</head>
+<body>
+    <div class="qw" role="banner">
+        <div class="qy">
+            <a href="page 1.html">
+                <img class="qe" src="assets/logo.svg" alt="Kinder">
+            </a>
+            <div class="qr" role="navigation">
+                <a href="page 1.html">Главная</a>
+                <a href="page 2.html" aria-current="page">Продукты</a>
+                <a href="page 3.html">О компании</a>
+                <a href="page 4.html">Контакты</a>
+            </div>
+            <a class="qq" href="page 1.html#quiz">✦ Подобрать вкус</a>
+        </div>
+    </div>
+
+    <main>
+        <div class="ww">
+            <img class="we" src="assets/milk.png" alt="">
+            <div class="wp">
+                <div class="qg">Выбирай по настроению</div>
+                <h1>Продукты <em>Kinder</em></h1>
+                <p>Нажми на сердечко, чтобы потом быстро найти свой любимый вкус.</p>
+            </div>
+            <img class="wr" src="assets/hero.png" alt="">
+        </div>
+
+        <div class="qy wt">
+            <div class="wy" aria-label="Категории">
+                <button aria-pressed="true" data-show="all">Все</button>
+                <button data-show="chocolate">Шоколад</button>
+                <button data-show="toy">С игрушкой</button>
+                <button data-show="cold">Из холодильника</button>
+                <button data-show="saved">♥ Любимые <span id="count">0</span></button>
+            </div>
+            <div class="wu" hidden>
+                <img src="assets/joy.png" alt="">
+                <h2>Здесь пока пусто</h2>
+                <p>Нажми на сердечко у продукта, и он появится здесь.</p>
+                <button class="qv">Смотреть все вкусы</button>
+            </div>
+            <div class="qj">
+                <div class="qk" role="article" id="chocolate" data-type="chocolate">
+                    <button class="wi" aria-label="В любимые — Kinder Chocolate">♥</button>
+                    <p hidden>Каждый маленький батончик завёрнут отдельно. Разломи его пополам, и увидишь белую молочную начинку.</p>
+                    <img src="assets/chocolate.png" alt="Kinder Chocolate">
+                    <h3>Kinder Chocolate</h3>
+                    <p>Молочный шоколад с нежной молочной начинкой.</p>
+                    <a class="ql" href="https://www.kinder.com/kz/ru/kinder-chocolate" aria-label="Подробнее о Kinder Chocolate">Подробнее ↗</a>
+                </div>
+                <div class="qk" role="article" id="surprise" data-type="toy">
+                    <button class="wi" aria-label="В любимые — Kinder Сюрприз">♥</button>
+                    <p hidden>Под слоем молочного шоколада — белый внутренний слой. А в самой середине спрятана капсула с игрушкой.</p>
+                    <img src="assets/surprise.png" alt="Kinder Сюрприз">
+                    <h3>Kinder Сюрприз</h3>
+                    <p>Шоколадное яйцо с игрушкой внутри.</p>
+                    <a class="ql" href="https://www.kinder.com/kz/ru/kinder-surprise" aria-label="Подробнее о Kinder Сюрприз">Подробнее ↗</a>
+                </div>
+                <div class="qk" role="article" id="bueno" data-type="chocolate">
+                    <button class="wi" aria-label="В любимые — Kinder Bueno">♥</button>
+                    <p hidden>У каждой подушечки тонкие вафельные стенки. Внутри — крем с фундуком, сверху — полоски тёмного шоколада.</p>
+                    <img src="assets/bueno.png" alt="Kinder Bueno">
+                    <h3>Kinder Bueno</h3>
+                    <p>Тонкая вафля с кремом из лесных орехов под слоем шоколада.</p>
+                    <a class="ql" href="https://www.kinder.com/kz/ru/kinder-bueno" aria-label="Подробнее о Kinder Bueno">Подробнее ↗</a>
+                </div>
+                <div class="qk" role="article" id="slice" data-type="cold">
+                    <button class="wi" aria-label="В любимые — Kinder Молочный Ломтик">♥</button>
+                    <p hidden>Между двумя тонкими бисквитами с какао прячется молочная начинка. Попробуй ломтик прямо из холодильника.</p>
+                    <img src="assets/slice.png" alt="Kinder Молочный Ломтик">
+                    <h3>Kinder Молочный Ломтик</h3>
+                    <p>Воздушная молочная начинка между двумя бисквитами с какао.</p>
+                    <a class="ql" href="https://www.kinder.com/kz/ru/kinder-milk-slice" aria-label="Подробнее о Kinder Молочный Ломтик">Подробнее ↗</a>
+                </div>
+                <div class="qk" role="article" id="joy" data-type="toy">
+                    <button class="wi" aria-label="В любимые — Kinder Joy">♥</button>
+                    <p hidden>В одной половинке тебя ждут два слоя крема и хрустящие вафельные шарики. Игрушка лежит отдельно.</p>
+                    <img src="assets/joy.png" alt="Kinder Joy">
+                    <h3>Kinder Joy</h3>
+                    <p>В одной половинке — крем и хрустящие шарики, в другой — игрушка.</p>
+                    <a class="ql" href="https://www.kinder.com/kz/ru/kinder-joy" aria-label="Подробнее о Kinder Joy">Подробнее ↗</a>
+                </div>
+                <div class="qk" role="article" id="pingui" data-type="cold">
+                    <button class="wi" aria-label="В любимые — Kinder Pingui">♥</button>
+                    <p hidden>Хрустящая глазурь скрывает несколько слоёв бисквита и молочного крема. Вкуснее всего из холодильника.</p>
+                    <img src="assets/pingui.png" alt="Kinder Pingui">
+                    <h3>Kinder Pingui</h3>
+                    <p>Прохладный бисквитный десерт с молочным кремом и шоколадной глазурью.</p>
+                    <a class="ql" href="https://www.kinder.com/kz/ru/kinder-pingui" aria-label="Подробнее о Kinder Pingui">Подробнее ↗</a>
+                </div>
+                <div class="qk" role="article" id="cereals" data-type="chocolate">
+                    <button class="wi" aria-label="В любимые — Kinder Злаки">♥</button>
+                    <p hidden>В молочную начинку добавлены воздушные злаки. Снаружи батончик покрыт тонким слоем шоколада.</p>
+                    <img src="assets/cereals.png" alt="Kinder Злаки">
+                    <h3>Kinder Злаки</h3>
+                    <p>Хрустящие злаки в молочной начинке под тонкой шоколадной оболочкой.</p>
+                    <a class="ql" href="https://www.kinder.com/kz/ru/kinder-chocolate-cereals" aria-label="Подробнее о Kinder Злаки">Подробнее ↗</a>
+                </div>
+                <div class="qk" role="article" id="king" data-type="cold">
+                    <button class="wi" aria-label="В любимые — Kinder Maxi King">♥</button>
+                    <p hidden>Под кусочками орехов и шоколадом скрывается вафля. Внутри — молочный крем с карамельной серединкой. Десерт подают охлаждённым.</p>
+                    <img src="assets/king.png" alt="Kinder Maxi King">
+                    <h3>Kinder Maxi King</h3>
+                    <p>Молочная начинка и карамель под хрустящей ореховой корочкой.</p>
+                    <a class="ql" href="https://www.kinder.com/kz/ru/kinder-maxi-king" aria-label="Подробнее о Kinder Maxi King">Подробнее ↗</a>
+                </div>
+                <div class="qk" role="article" id="delice" data-type="chocolate">
+                    <button class="wi" aria-label="В любимые — Kinder Délice">♥</button>
+                    <p hidden>Мягкие слои бисквита с какао соединяет светлая молочная прослойка. Сверху десерт покрыт глазурью.</p>
+                    <img src="assets/delice.png" alt="Kinder Délice">
+                    <h3>Kinder Délice</h3>
+                    <p>Бисквит с какао, молочная прослойка и шоколадная глазурь.</p>
+                    <a class="ql" href="https://www.kinder.com/kz/ru/kinder-delice" aria-label="Подробнее о Kinder Délice">Подробнее ↗</a>
+                </div>
+            </div>
+            <a class="wo" href="page 1.html#quiz">
+                <img src="assets/surprise.png" alt="">
+                <strong>Какой Kinder твой?</strong>
+                <span>Пройти тест →</span>
+            </a>
+        </div>
+
+        <dialog aria-labelledby="name">
+            <button class="qx" aria-label="Закрыть">x</button>
+            <div class="qc"></div>
+            <h2 id="name"></h2>
+            <p></p>
+            <a class="qv">Состав на сайте Kinder ↗</a>
+        </dialog>
+    </main>
+
+    <div class="qt" role="contentinfo">
+        <div class="qr" role="navigation">
+            <a href="page 1.html">Главная</a>
+            <a href="page 2.html" aria-current="page">Продукты</a>
+            <a href="page 3.html">О компании</a>
+            <a href="page 4.html">Контакты</a>
+        </div>
+        <a href="https://www.ferrero.com/kz/ru/contact-us">Поддержка Ferrero ↗</a>
+    </div>
+</body>
+</html>
